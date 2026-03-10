@@ -1,0 +1,12 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+portfolio/node_modules
+portfolio/dist
+portfolio/tsc-errors.txt
+portfolio/tsc-errors-cmd.txt
